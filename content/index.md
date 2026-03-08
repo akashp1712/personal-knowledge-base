@@ -91,6 +91,18 @@ What's Inside
 
   :::u-page-feature
   ---
+  icon: i-lucide-cpu
+  to: /ai-sdk
+  ---
+  #title
+  AI SDK 6
+
+  #description
+  Building AI apps with Vercel's AI SDK — text generation, streaming, structured output, embeddings, and agents.
+  :::
+
+  :::u-page-feature
+  ---
   icon: i-lucide-book-open
   to: /syntax-reference/introduction
   ---
