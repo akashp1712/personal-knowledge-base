@@ -5,12 +5,21 @@ A personal knowledge base built with [Docus](https://docus.dev) and [Nuxt](https
 ## Development
 
 ```bash
-# Install the locked versions on Node 24
+# Install the locked versions on Node 24.15 or later in the 24.x line
 npm ci
 
 # Start development server
 npm run dev
 ```
+
+Use localhost or forward port 3000 to localhost in a dev container.
+For a trusted remote development proxy, add only its exact hostname to
+`devServer.allowedHosts` in your local Nuxt config. Keep the dev server
+behind the authenticated proxy.
+
+Studio stays on 1.1.0 with its existing `STUDIO_*` provider settings.
+Confirm the repository and branch in `nuxt.config.ts` before publishing
+from `/_studio`. Studio requires a server for authentication.
 
 ## Structure
 
