@@ -5,8 +5,8 @@ A personal knowledge base built with [Docus](https://docus.dev) and [Nuxt](https
 ## Development
 
 ```bash
-# Install dependencies
-npm install
+# Install the locked versions on Node 24
+npm ci
 
 # Start development server
 npm run dev
@@ -28,6 +28,22 @@ content/                        # Markdown content
 
 ```bash
 npm run build
+```
+
+The build checks rendered links, heading anchors, local images and prerendered
+HTML and payloads against the paths in Nuxt Content's generated database. It
+also checks both public search dumps, then writes a static sitemap for
+`https://knowledge.akashpanchal.com`. Set `sitemap: false` in frontmatter to
+omit a public page from the sitemap.
+
+Both Docus collections are public. Keep unpublished material outside
+`content/`. Hiding a page from navigation or the sitemap still leaves it
+searchable. The build rejects records marked `draft: true` or `private: true`.
+
+To check existing local output again after a build, run
+
+```bash
+node --input-type=module -e "import { checkDocs } from './scripts/check-docs.mjs'; checkDocs('.output/public')"
 ```
 
 ## License
