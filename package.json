@@ -9,5 +9,8 @@
     "docus": "latest",
     "nuxt": "^4.2.2",
     "nuxt-studio": "^1.1.0"
+  },
+  "devDependencies": {
+    "parse5": "8.0.0"
   }
 }
