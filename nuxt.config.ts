@@ -17,7 +17,7 @@ export default defineNuxtConfig({
     repository: {
       provider: 'github', // 'github' or 'gitlab'
       owner: 'akashp1712', // your GitHub/GitLab username or organization
-      repo: 'knowledge', // your repository name
+      repo: 'personal-knowledge-base', // your repository name
       branch: 'main', // the branch to commit to (default: main)
     }
   }
