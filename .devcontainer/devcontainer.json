@@ -1,8 +1,8 @@
 {
 	"name": "Nuxt.js",
-	"image": "mcr.microsoft.com/devcontainers/javascript-node:22",
+	"image": "mcr.microsoft.com/devcontainers/javascript-node:24",
 	"forwardPorts": [3000],
-	"postCreateCommand": "npm install",
+	"postCreateCommand": "npm ci",
 	"customizations": {
 		"vscode": {
 			"extensions": [

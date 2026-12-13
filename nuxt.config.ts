@@ -1,4 +1,5 @@
 export default defineNuxtConfig({
+  docus: { assistant: { enabled: false } },
   icon: {
     clientBundle: {
       scan: { globInclude: ['content/**/*.{md,yml}', 'content/**/.navigation.yml'] },
@@ -25,10 +26,11 @@ export default defineNuxtConfig({
       writeSitemap(publicDir, checkDocs(publicDir))
     }
   },
-  vite: {
-    server: {
-      allowedHosts: true
-    }
+  // Bundle both Nuxt’s generated async-context import and its bare import together.
+  vite: { ssr: { noExternal: ['unctx'] } },
+  routeRules: {
+    '/_studio': { prerender: false, headers: { 'cache-control': 'private, no-store' } },
+    '/__nuxt_studio/**': { prerender: false, headers: { 'cache-control': 'private, no-store' } }
   },
   modules: [
     '@nuxt/content',

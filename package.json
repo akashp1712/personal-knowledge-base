@@ -5,10 +5,11 @@
     "build": "nuxt build --extends docus"
   },
   "dependencies": {
+    "@nuxt/content": "3.16.2",
     "better-sqlite3": "^12.5.0",
-    "docus": "latest",
-    "nuxt": "^4.2.2",
-    "nuxt-studio": "^1.1.0"
+    "docus": "5.13.0",
+    "nuxt": "4.6.4",
+    "nuxt-studio": "1.1.0"
   },
   "devDependencies": {
     "parse5": "8.0.0"
